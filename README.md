@@ -60,12 +60,9 @@ My goal is to build intelligent systems and practical AI-powered solutions. I'm 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krysna-dev&show_icons=true&theme=transparent" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krysna-dev&layout=compact&theme=transparent" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=krysna-dev&theme=transparent" />
+  <img src="./profile/stats.svg" height="180" alt="GitHub Statistics" />
+  &nbsp;&nbsp;
+  <img src="./profile/top-langs.svg" height="180" alt="Top Languages" />
 </p>
 
 ---
