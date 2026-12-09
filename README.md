@@ -1,6 +1,6 @@
 <div align="center">
 
-<h>Hey, I'm Krishna Bala Shrestha 👋</h1>
+<h1>Hey, I'm Krishna Bala Shrestha 👋</h1>
 <h3>Aspiring AI Engineer · IT Undergraduate · Data &amp; Technology Enthusiast</h3>
 
 <p>
