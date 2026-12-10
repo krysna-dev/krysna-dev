@@ -91,16 +91,17 @@ I'm an IT undergraduate passionate about turning raw data into meaningful insigh
 
 ---
 
+
 ### 📊 GitHub Statistics
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=krysna-dev&show_icons=true&hide_rank=true&include_all_commits=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&border_color=30363D&border_radius=8"
+    src="./profile/stats.svg"
     height="165"
     alt="GitHub Statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=krysna-dev&layout=compact&langs_count=5&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=8"
+    src="./profile/top-langs.svg"
     height="165"
     alt="Top Languages"
   />
