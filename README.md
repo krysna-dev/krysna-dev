@@ -1,5 +1,4 @@
 
-
 <div align="center">
 
 # Hey, I'm Krishna Bala Shrestha 👋
@@ -121,4 +120,3 @@ I'm an IT undergraduate passionate about turning raw data into meaningful insigh
   <p><i>Always learning, always building, always improving.</i></p>
   <img src="https://komarev.com/ghpvc/?username=krysna-dev&label=Profile%20Views&color=58A6FF&style=flat-square" alt="Profile views" />
 </div>
-
