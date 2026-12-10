@@ -8,8 +8,8 @@
 </p>
 
 <p>
-  <a href="https://shrestha-krishna.com.np">
-    <img src="https://img.shields.io/badge/Portfolio-shrestha--krishna.com.np-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="https://krysna.is-a.dev">
+    <img src="https://img.shields.io/badge/Portfolio-krysna.is--a.dev-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/krishna-bala-shrestha/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
