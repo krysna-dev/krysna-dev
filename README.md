@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0B0F16&text=KRYSNA&fontColor=F0F6FC&fontSize=72&fontAlignY=43&desc=INTELLIGENCE%20%2F%20DATA%20%2F%20TECHNOLOGY&descAlignY=70&descSize=12&animation=fadeIn" width="100%" />
 
-<br/
+<br/>
 
 # Krishna Bala Shrestha
 
