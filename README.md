@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="./assets/Brand%20Mark.png" width="340" alt="KRYSNA Brand Mark" />
@@ -55,10 +54,13 @@ I'm interested in understanding how data becomes information, how intelligent sy
 **DATA & DATABASES**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
-  <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="32" alt="Pandas" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/microsoftexcel/217346" height="32" alt="Microsoft Excel" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/googlesheets/34A853" height="32" alt="Google Sheets" />
+  &nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql" height="32" alt="MySQL" />
 </p>
 
 **DEVELOPMENT & DESIGN TOOLS**
@@ -75,52 +77,56 @@ I'm interested in understanding how data becomes information, how intelligent sy
   <tr>
     <td width="50%" valign="top">
 
-<sub>01 / DATA ANALYTICS</sub>
+<sub>01 &nbsp; / &nbsp; DATA ANALYTICS</sub>
 
-### U-19 Basketball Social Media Analytics
+<h3>U-19 Basketball Social Media Analytics</h3>
 
-<img src="https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/GOOGLE_SHEETS-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
+<sub>Social media performance · Campaign insights</sub>
 
-**[EXPLORE PROJECT ↗](https://github.com/krysna-dev/u19-basketball-social-media-analytics)**
+<br/><br/>
+
+<a href="https://github.com/krysna-dev/u19-basketball-social-media-analytics">VIEW REPOSITORY ↗</a>
 
     </td>
     <td width="50%" valign="top">
 
-<sub>02 / PYTHON · DATA ANALYSIS</sub>
+<sub>02 &nbsp; / &nbsp; PYTHON & EDA</sub>
 
-### NBA Player Efficiency EDA
+<h3>NBA Player Efficiency</h3>
 
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PANDAS-150458?style=flat-square&logo=pandas&logoColor=white" />
+<sub>Player performance · Statistical analysis</sub>
 
-**[EXPLORE PROJECT ↗](https://github.com/krysna-dev/nba-player-efficiency-eda)**
+<br/><br/>
+
+<a href="https://github.com/krysna-dev/nba-player-efficiency-eda">VIEW REPOSITORY ↗</a>
 
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-<sub>03 / R · DATA ANALYSIS</sub>
+<sub>03 &nbsp; / &nbsp; R & DATA ANALYSIS</sub>
 
-### Retail Sales EDA
+<h3>Retail Sales EDA</h3>
 
-<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
-<img src="https://img.shields.io/badge/GGPLOT2-447099?style=flat-square" />
+<sub>Sales trends · Customer insights</sub>
 
-**[EXPLORE PROJECT ↗](https://github.com/krysna-dev/retail-sales-eda-r)**
+<br/><br/>
+
+<a href="https://github.com/krysna-dev/retail-sales-eda-r">VIEW REPOSITORY ↗</a>
 
     </td>
     <td width="50%" valign="top">
 
-<sub>04 / UI · UX DESIGN</sub>
+<sub>04 &nbsp; / &nbsp; UI / UX DESIGN</sub>
 
-### ATITHI — QR Dining Concept
+<h3>ATITHI</h3>
 
-<img src="https://img.shields.io/badge/FIGMA-F24E1E?style=flat-square&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/UI%2FUX-0D1117?style=flat-square" />
+<sub>Design project · Interface exploration</sub>
 
-**[EXPLORE PROJECT ↗](https://github.com/Krrishnasht1802/ATITHI)**
+<br/><br/>
+
+<a href="https://github.com/Krrishnasht1802/ATITHI">VIEW REPOSITORY ↗</a>
 
     </td>
   </tr>
@@ -128,8 +134,10 @@ I'm interested in understanding how data becomes information, how intelligent sy
 
 <div align="center">
 
+<br/>
+
 <a href="https://github.com/krysna-dev?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Explore all repositories" />
+  <img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="View all projects" />
 </a>
 
 </div>
