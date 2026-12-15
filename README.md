@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="./assets/Brand%20Mark.png" width="340" alt="KRYSNA Brand Mark" />
@@ -57,80 +56,90 @@ Currently focused on strengthening my technical fundamentals, exploring AI and m
 
 ## 03 / SELECTED PROJECTS
 
-A collection of analytical and software projects built around practical datasets, measurable questions, and real-world applications.
+<div align="center">
+  <sub>SELECTED WORK &nbsp; / &nbsp; DATA · ANALYSIS · SOFTWARE</sub>
+</div>
 
-<p>
-  <sub>01 — SPREADSHEET ANALYTICS · GOOGLE SHEETS</sub>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### [U-19 Basketball Social Media Analytics](https://github.com/krysna-dev/u19-basketball-social-media-analytics)
+<p><sub>01 &nbsp; / &nbsp; SPREADSHEET ANALYTICS</sub></p>
 
-A multi-platform performance tracker analyzing the U-19 Girls Basketball League 2083 across Instagram, Facebook, and TikTok.
+<h3>U-19 Basketball Social Media Analytics</h3>
 
-- Consolidated **478 records** to examine views, reach, engagement, and month-over-month growth.
-- Built a structured reporting model using lookup tables, formulas, pivot tables, charts, and interactive slicers.
-- Identified content performance patterns and opportunities to improve posting strategy.
+<p>Tracking campaign performance across Instagram, Facebook, and TikTok for a youth basketball league.</p>
 
-`GOOGLE SHEETS` `EXCEL` `PIVOT TABLES` `DATA ANALYTICS`
+<p><strong>1.04M+</strong> reported views<br/>
+<strong>478</strong> platform records<br/>
+<strong>3</strong> social platforms</p>
 
-[REPOSITORY ↗](https://github.com/krysna-dev/u19-basketball-social-media-analytics) · [LIVE DASHBOARD ↗](https://docs.google.com/spreadsheets/d/1f9qqUp-j7jl7vvMUkxxpXiA_IRO9Uy-lgoGt30Y2rPg/edit?usp=sharing)
+<p><sub>GOOGLE SHEETS · EXCEL · PIVOT TABLES</sub></p>
 
----
+<a href="https://github.com/krysna-dev/u19-basketball-social-media-analytics">VIEW PROJECT ↗</a>
+&nbsp;·&nbsp;
+<a href="https://docs.google.com/spreadsheets/d/1f9qqUp-j7jl7vvMUkxxpXiA_IRO9Uy-lgoGt30Y2rPg/edit?usp=sharing">LIVE DASHBOARD ↗</a>
 
-<p>
-  <sub>02 — EXPLORATORY DATA ANALYSIS · PYTHON</sub>
-</p>
+</td>
+<td width="50%" valign="top">
 
-### [NBA Player Scoring & Efficiency EDA](https://github.com/krysna-dev/nba-player-efficiency-eda)
+<p><sub>02 &nbsp; / &nbsp; EXPLORATORY DATA ANALYSIS</sub></p>
 
-An exploration of 2025–26 NBA player statistics, focusing on scoring output, playmaking, and shooting efficiency.
+<h3>NBA Player Scoring & Efficiency</h3>
 
-- Cleaned and prepared player statistics, narrowing the analysis to **350 rotation players**.
-- Engineered metrics including True Shooting Percentage, Points per Minute, and Assist-to-Turnover Ratio.
-- Used statistical visualizations to compare player performance and identify efficiency patterns.
+<p>Investigating NBA player performance through scoring, shooting efficiency, and playmaking metrics.</p>
 
-`PYTHON` `PANDAS` `MATPLOTLIB` `GOOGLE COLAB`
+<p><strong>350</strong> rotation players<br/>
+<strong>3</strong> engineered metrics<br/>
+<strong>5</strong> playing positions</p>
 
-[REPOSITORY ↗](https://github.com/krysna-dev/nba-player-efficiency-eda)
+<p><sub>PYTHON · PANDAS · MATPLOTLIB</sub></p>
 
----
+<a href="https://github.com/krysna-dev/nba-player-efficiency-eda">VIEW PROJECT ↗</a>
 
-<p>
-  <sub>03 — BUSINESS DATA ANALYSIS · R</sub>
-</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### [Retail Sales & Customer Satisfaction EDA](https://github.com/krysna-dev/retail-sales-eda-r)
+<p><sub>03 &nbsp; / &nbsp; BUSINESS DATA ANALYSIS</sub></p>
 
-An end-to-end analysis of retail transactions exploring revenue, customer segments, product performance, and customer satisfaction.
+<h3>Retail Sales & Customer Satisfaction</h3>
 
-- Processed a dataset of **302,010 raw transactions**, producing 293,905 cleaned orders.
-- Analyzed revenue trends, customer segments, product brands, shipping methods, and payment channels.
-- Identified patterns in customer satisfaction and developed data-driven business recommendations.
+<p>Analyzing retail transactions to uncover revenue patterns, customer behavior, and satisfaction trends.</p>
 
-`R` `DATA.TABLE` `DPLYR` `GGPLOT2`
+<p><strong>293,905</strong> cleaned orders<br/>
+<strong>86,485</strong> unique customers<br/>
+<strong>$401.9M</strong> total revenue</p>
 
-[REPOSITORY ↗](https://github.com/krysna-dev/retail-sales-eda-r)
+<p><sub>R · DPLYR · GGPLOT2 · DATA.TABLE</sub></p>
 
----
+<a href="https://github.com/krysna-dev/retail-sales-eda-r">VIEW PROJECT ↗</a>
 
-<p>
-  <sub>04 — SOFTWARE DEVELOPMENT</sub>
-</p>
+</td>
+<td width="50%" valign="top">
 
-### [ATITHI](https://github.com/Krrishnasht1802/ATITHI)
+<p><sub>04 &nbsp; / &nbsp; SOFTWARE DEVELOPMENT</sub></p>
 
-A collaborative software project.
+<h3>ATITHI</h3>
 
-[REPOSITORY ↗](https://github.com/Krrishnasht1802/ATITHI)
+<p>A software development project. Explore the repository for its implementation and technical details.</p>
 
----
+<p><strong>COLLABORATIVE PROJECT</strong></p>
+
+<p><sub>SOFTWARE DEVELOPMENT</sub></p>
+
+<a href="https://github.com/Krrishnasht1802/ATITHI">VIEW PROJECT ↗</a>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
-
-<a href="https://github.com/krysna-dev?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0B0F16?style=for-the-badge&logo=github&logoColor=58A6FF" />
-</a>
-
+  <br/>
+  <a href="https://github.com/krysna-dev?tab=repositories">
+    <img src="https://img.shields.io/badge/MORE_ON_GITHUB-0B0F16?style=for-the-badge&logo=github&logoColor=58A6FF" />
+  </a>
 </div>
 
 ---
