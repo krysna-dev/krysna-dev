@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/Brand%20Mark.png" width="190" alt="KRYSNA Brand Mark" />
+<img src="./assets/Brand%20Mark.png" width="240" alt="KRYSNA Brand Mark" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0B0F16&text=INTELLIGENCE%20%2F%20DATA%20%2F%20TECHNOLOGY&fontColor=8B949E&fontSize=12&fontAlignY=55" width="100%" />
 
