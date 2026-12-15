@@ -57,18 +57,79 @@ Currently focused on strengthening my technical fundamentals, exploring AI and m
 
 ## 03 / SELECTED PROJECTS
 
-A selection of projects exploring data analytics, exploratory data analysis, and software development.
+A collection of analytical and software projects built around practical datasets, measurable questions, and real-world applications.
 
-| NO. | PROJECT | DESCRIPTION | DOMAIN |
-|:---:|---|---|---|
-| 01 | [U-19 Basketball Social Media Analytics](https://github.com/krysna-dev/u19-basketball-social-media-analytics) | An analysis of social media performance and campaign engagement for a youth basketball league. | Data Analytics |
-| 02 | [NBA Player Efficiency EDA](https://github.com/krysna-dev/nba-player-efficiency-eda) | Exploratory data analysis focused on NBA player performance and efficiency. | Python · EDA |
-| 03 | [Retail Sales EDA](https://github.com/krysna-dev/retail-sales-eda-r) | Exploratory analysis of retail sales data to investigate patterns and trends. | R · EDA |
-| 04 | [ATITHI](https://github.com/Krrishnasht1802/ATITHI) | A QR-based dining concept exploring technology-driven hospitality experiences. | Software Development |
+<p>
+  <sub>01 — SPREADSHEET ANALYTICS · GOOGLE SHEETS</sub>
+</p>
+
+### [U-19 Basketball Social Media Analytics](https://github.com/krysna-dev/u19-basketball-social-media-analytics)
+
+A multi-platform performance tracker analyzing the U-19 Girls Basketball League 2083 across Instagram, Facebook, and TikTok.
+
+- Consolidated **478 records** to examine views, reach, engagement, and month-over-month growth.
+- Built a structured reporting model using lookup tables, formulas, pivot tables, charts, and interactive slicers.
+- Identified content performance patterns and opportunities to improve posting strategy.
+
+`GOOGLE SHEETS` `EXCEL` `PIVOT TABLES` `DATA ANALYTICS`
+
+[REPOSITORY ↗](https://github.com/krysna-dev/u19-basketball-social-media-analytics) · [LIVE DASHBOARD ↗](https://docs.google.com/spreadsheets/d/1f9qqUp-j7jl7vvMUkxxpXiA_IRO9Uy-lgoGt30Y2rPg/edit?usp=sharing)
+
+---
+
+<p>
+  <sub>02 — EXPLORATORY DATA ANALYSIS · PYTHON</sub>
+</p>
+
+### [NBA Player Scoring & Efficiency EDA](https://github.com/krysna-dev/nba-player-efficiency-eda)
+
+An exploration of 2025–26 NBA player statistics, focusing on scoring output, playmaking, and shooting efficiency.
+
+- Cleaned and prepared player statistics, narrowing the analysis to **350 rotation players**.
+- Engineered metrics including True Shooting Percentage, Points per Minute, and Assist-to-Turnover Ratio.
+- Used statistical visualizations to compare player performance and identify efficiency patterns.
+
+`PYTHON` `PANDAS` `MATPLOTLIB` `GOOGLE COLAB`
+
+[REPOSITORY ↗](https://github.com/krysna-dev/nba-player-efficiency-eda)
+
+---
+
+<p>
+  <sub>03 — BUSINESS DATA ANALYSIS · R</sub>
+</p>
+
+### [Retail Sales & Customer Satisfaction EDA](https://github.com/krysna-dev/retail-sales-eda-r)
+
+An end-to-end analysis of retail transactions exploring revenue, customer segments, product performance, and customer satisfaction.
+
+- Processed a dataset of **302,010 raw transactions**, producing 293,905 cleaned orders.
+- Analyzed revenue trends, customer segments, product brands, shipping methods, and payment channels.
+- Identified patterns in customer satisfaction and developed data-driven business recommendations.
+
+`R` `DATA.TABLE` `DPLYR` `GGPLOT2`
+
+[REPOSITORY ↗](https://github.com/krysna-dev/retail-sales-eda-r)
+
+---
+
+<p>
+  <sub>04 — SOFTWARE DEVELOPMENT</sub>
+</p>
+
+### [ATITHI](https://github.com/Krrishnasht1802/ATITHI)
+
+A collaborative software project.
+
+[REPOSITORY ↗](https://github.com/Krrishnasht1802/ATITHI)
+
+---
 
 <div align="center">
 
-<sub>EXPLORE MORE PROJECTS ON <a href="https://github.com/krysna-dev?tab=repositories">GITHUB →</a></sub>
+<a href="https://github.com/krysna-dev?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0B0F16?style=for-the-badge&logo=github&logoColor=58A6FF" />
+</a>
 
 </div>
 
