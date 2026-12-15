@@ -58,7 +58,7 @@ I'm interested in understanding how data becomes information, how intelligent sy
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
-  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+  <img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets" />
 </p>
 
 **DEVELOPMENT & DESIGN TOOLS**
@@ -75,48 +75,52 @@ I'm interested in understanding how data becomes information, how intelligent sy
   <tr>
     <td width="50%" valign="top">
 
-**01 / DATA ANALYTICS**
+<sub>01 / DATA ANALYTICS</sub>
 
 ### U-19 Basketball Social Media Analytics
 
-`EXCEL` `GOOGLE SHEETS` `ANALYTICS`
+<img src="https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/GOOGLE_SHEETS-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
 
-<a href="https://github.com/krysna-dev/u19-basketball-social-media-analytics">View Project ↗</a>
+**[EXPLORE PROJECT ↗](https://github.com/krysna-dev/u19-basketball-social-media-analytics)**
 
     </td>
     <td width="50%" valign="top">
 
-**02 / PYTHON · EDA**
+<sub>02 / PYTHON · DATA ANALYSIS</sub>
 
 ### NBA Player Efficiency EDA
 
-`PYTHON` `PANDAS` `EDA`
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PANDAS-150458?style=flat-square&logo=pandas&logoColor=white" />
 
-<a href="https://github.com/krysna-dev/nba-player-efficiency-eda">View Project ↗</a>
+**[EXPLORE PROJECT ↗](https://github.com/krysna-dev/nba-player-efficiency-eda)**
 
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-**03 / R · EDA**
+<sub>03 / R · DATA ANALYSIS</sub>
 
 ### Retail Sales EDA
 
-`R` `DATA ANALYSIS` `VISUALIZATION`
+<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
+<img src="https://img.shields.io/badge/GGPLOT2-447099?style=flat-square" />
 
-<a href="https://github.com/krysna-dev/retail-sales-eda-r">View Project ↗</a>
+**[EXPLORE PROJECT ↗](https://github.com/krysna-dev/retail-sales-eda-r)**
 
     </td>
     <td width="50%" valign="top">
 
-**04 / UI · UX DESIGN**
+<sub>04 / UI · UX DESIGN</sub>
 
-### ATITHI
+### ATITHI — QR Dining Concept
 
-`FIGMA` `UI/UX` `PROTOTYPING`
+<img src="https://img.shields.io/badge/FIGMA-F24E1E?style=flat-square&logo=figma&logoColor=white" />
+<img src="https://img.shields.io/badge/UI%2FUX-0D1117?style=flat-square" />
 
-<a href="https://github.com/Krrishnasht1802/ATITHI">View Project ↗</a>
+**[EXPLORE PROJECT ↗](https://github.com/Krrishnasht1802/ATITHI)**
 
     </td>
   </tr>
