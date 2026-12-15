@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="./assets/Brand%20Mark.png" width="340" alt="KRYSNA Brand Mark" />
@@ -8,21 +9,23 @@
 
 # Krishna Bala Shrestha
 
-### Aspiring AI Engineer · IT Undergraduate · Data & Technology Enthusiast
+**Aspiring AI Engineer · IT Undergraduate · Data & Technology Enthusiast**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Exploring+Artificial+Intelligence;Learning+Data+%26+Technology;Building+Practical+Projects" alt="Typing SVG" />
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Exploring+Artificial+Intelligence;Building+with+Python%2C+R+%26+Data;Turning+Ideas+into+Practical+Solutions" alt="Typing SVG" />
+</p>
 
-<br/>
-
-<a href="https://krysna.is-a.dev">
-  <img src="https://img.shields.io/badge/PORTFOLIO-0B0F16?style=for-the-badge&logo=vercel&logoColor=58A6FF" />
-</a>
-<a href="https://www.linkedin.com/in/krishna-bala-shrestha/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0B0F16?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
-</a>
-<a href="mailto:krishnashrestha2006@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-0B0F16?style=for-the-badge&logo=gmail&logoColor=58A6FF" />
-</a>
+<p>
+  <a href="https://krysna.is-a.dev">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/krishna-bala-shrestha/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn" />
+  </a>
+  <a href="mailto:krishnashrestha2006@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email" />
+  </a>
+</p>
 
 </div>
 
@@ -34,112 +37,97 @@ I'm an Information Technology undergraduate at **Lord Buddha Education Foundatio
 
 I'm interested in understanding how data becomes information, how intelligent systems work, and how technology can be applied to solve practical problems.
 
-Currently focused on strengthening my technical fundamentals, exploring AI and machine learning, and developing projects that connect learning with real-world applications.
+- **Education** — BSc (Hons) in Information Technology
+- **Career Direction** — Artificial Intelligence & Machine Learning
+- **Current Focus** — Python, R, SQL, Data Analytics & Exploratory Data Analysis
+- **Approach** — Learning through practical projects, experimentation, and continuous improvement
 
 ---
 
 ## 02 / TECHNOLOGIES
 
-**Languages & Programming**
+**PROGRAMMING**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,r,java,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=python,r,java,js,html,css" alt="Programming Languages" />
 </p>
 
-**Tools & Platforms**
+**DATA & DATABASES**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" alt="Google Sheets" />
+</p>
+
+**DEVELOPMENT & DESIGN TOOLS**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development Tools" />
 </p>
 
 ---
 
 ## 03 / SELECTED PROJECTS
 
-<div align="center">
-  <sub>SELECTED WORK &nbsp; / &nbsp; DATA · ANALYSIS · SOFTWARE</sub>
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**01 / DATA ANALYTICS**
 
-<p><sub>01 &nbsp; / &nbsp; SPREADSHEET ANALYTICS</sub></p>
+### U-19 Basketball Social Media Analytics
 
-<h3>U-19 Basketball Social Media Analytics</h3>
+`EXCEL` `GOOGLE SHEETS` `ANALYTICS`
 
-<p>Tracking campaign performance across Instagram, Facebook, and TikTok for a youth basketball league.</p>
+<a href="https://github.com/krysna-dev/u19-basketball-social-media-analytics">View Project ↗</a>
 
-<p><strong>1.04M+</strong> reported views<br/>
-<strong>478</strong> platform records<br/>
-<strong>3</strong> social platforms</p>
+    </td>
+    <td width="50%" valign="top">
 
-<p><sub>GOOGLE SHEETS · EXCEL · PIVOT TABLES</sub></p>
+**02 / PYTHON · EDA**
 
-<a href="https://github.com/krysna-dev/u19-basketball-social-media-analytics">VIEW PROJECT ↗</a>
-&nbsp;·&nbsp;
-<a href="https://docs.google.com/spreadsheets/d/1f9qqUp-j7jl7vvMUkxxpXiA_IRO9Uy-lgoGt30Y2rPg/edit?usp=sharing">LIVE DASHBOARD ↗</a>
+### NBA Player Efficiency EDA
 
-</td>
-<td width="50%" valign="top">
+`PYTHON` `PANDAS` `EDA`
 
-<p><sub>02 &nbsp; / &nbsp; EXPLORATORY DATA ANALYSIS</sub></p>
+<a href="https://github.com/krysna-dev/nba-player-efficiency-eda">View Project ↗</a>
 
-<h3>NBA Player Scoring & Efficiency</h3>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
 
-<p>Investigating NBA player performance through scoring, shooting efficiency, and playmaking metrics.</p>
+**03 / R · EDA**
 
-<p><strong>350</strong> rotation players<br/>
-<strong>3</strong> engineered metrics<br/>
-<strong>5</strong> playing positions</p>
+### Retail Sales EDA
 
-<p><sub>PYTHON · PANDAS · MATPLOTLIB</sub></p>
+`R` `DATA ANALYSIS` `VISUALIZATION`
 
-<a href="https://github.com/krysna-dev/nba-player-efficiency-eda">VIEW PROJECT ↗</a>
+<a href="https://github.com/krysna-dev/retail-sales-eda-r">View Project ↗</a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
-<p><sub>03 &nbsp; / &nbsp; BUSINESS DATA ANALYSIS</sub></p>
+**04 / UI · UX DESIGN**
 
-<h3>Retail Sales & Customer Satisfaction</h3>
+### ATITHI
 
-<p>Analyzing retail transactions to uncover revenue patterns, customer behavior, and satisfaction trends.</p>
+`FIGMA` `UI/UX` `PROTOTYPING`
 
-<p><strong>293,905</strong> cleaned orders<br/>
-<strong>86,485</strong> unique customers<br/>
-<strong>$401.9M</strong> total revenue</p>
+<a href="https://github.com/Krrishnasht1802/ATITHI">View Project ↗</a>
 
-<p><sub>R · DPLYR · GGPLOT2 · DATA.TABLE</sub></p>
-
-<a href="https://github.com/krysna-dev/retail-sales-eda-r">VIEW PROJECT ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-<p><sub>04 &nbsp; / &nbsp; SOFTWARE DEVELOPMENT</sub></p>
-
-<h3>ATITHI</h3>
-
-<p>A software development project. Explore the repository for its implementation and technical details.</p>
-
-<p><strong>COLLABORATIVE PROJECT</strong></p>
-
-<p><sub>SOFTWARE DEVELOPMENT</sub></p>
-
-<a href="https://github.com/Krrishnasht1802/ATITHI">VIEW PROJECT ↗</a>
-
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
-  <br/>
-  <a href="https://github.com/krysna-dev?tab=repositories">
-    <img src="https://img.shields.io/badge/MORE_ON_GITHUB-0B0F16?style=for-the-badge&logo=github&logoColor=58A6FF" />
-  </a>
+
+<a href="https://github.com/krysna-dev?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Explore all repositories" />
+</a>
+
 </div>
 
 ---
@@ -148,18 +136,22 @@ Currently focused on strengthening my technical fundamentals, exploring AI and m
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="49%" alt="GitHub Stats" />
-<img src="./profile/top-langs.svg" width="49%" alt="Top Languages" />
+<img src="./profile/stats.svg" height="165" alt="GitHub Statistics" />
+<img src="./profile/top-langs.svg" height="165" alt="Most Used Languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=krysna-dev&theme=github-dark-blue&hide_border=true&background=0D1117" width="75%" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=krysna-dev&hide_border=true&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" width="65%" alt="GitHub Contribution Streak" />
 
 </div>
 
 ---
 
 <div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=krysna-dev&label=PROFILE%20VIEWS&color=0D1117&style=flat-square" alt="Profile Views" />
+
+<br/><br/>
 
 <img src="./assets/logo.png" width="150" alt="KRYSNA Logo" />
 
