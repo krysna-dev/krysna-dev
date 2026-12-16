@@ -1,6 +1,7 @@
  <div align="center">
 
 <img src="./assets/Brand%20Mark.png" width="340" alt="KRYSNA Brand Mark" />
+
 # Krishna Bala Shrestha
 **IT Undergraduate · Aspiring AI Engineer · Data Enthusiast**
 
