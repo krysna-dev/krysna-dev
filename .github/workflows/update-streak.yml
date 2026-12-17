@@ -2,9 +2,15 @@
 name: Update GitHub Contribution Streak
 
 on:
+  workflow_dispatch:
+
   schedule:
     - cron: "15 0 * * *"
-  workflow_dispatch:
+
+  push:
+    paths:
+      - ".github/scripts/generate_streak.py"
+      - ".github/workflows/update-streak.yml"
 
 permissions:
   contents: write
@@ -23,6 +29,8 @@ jobs:
           python-version: "3.12"
 
       - name: Generate streak card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/generate_streak.py
 
       - name: Commit updated streak card
