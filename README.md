@@ -145,11 +145,11 @@ User-centered interface and digital experience concept.
 <div align="center">
 
 <img src="./profile/stats.svg" height="145" alt="GitHub Statistics" />
-<img src="./profile/top-langs.svg" height="145" alt="Most Used Languages" />
+<img src="./profile/top-langs.svg" height="145" alt="Top Languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=krysna-dev&timezone=Asia%2FKathmandu&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" width="75%" alt="GitHub Contribution Streak" />
+<img src="./profile/streak.svg" width="75%" alt="GitHub Contribution Streak" />
 
 <br/><br/>
 
