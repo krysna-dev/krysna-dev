@@ -11,25 +11,17 @@ Exploring intelligence. Building with code. Making sense of data.
 <br/>
 
 <a href="https://krysna.is-a.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/web.svg?color=%23F0F6FC" />
-    <img src="https://api.iconify.design/mdi/web.svg?color=%2324262B" width="27" height="27" alt="Portfolio" />
-  </picture>
+  <img src="https://api.iconify.design/mdi/web.svg?color=%2358A6FF" width="27" height="27" alt="Portfolio" />
 </a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/krishna-bala-shrestha/">
-  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="27" height="27" alt="LinkedIn" />
+  <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%230A66C2" width="27" height="27" alt="LinkedIn" />
 </a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:krishnashrestha2006@gmail.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/email-outline.svg?color=%23F0F6FC" />
-    <img src="https://api.iconify.design/mdi/email-outline.svg?color=%2324262B" width="27" height="27" alt="Email" />
-  </picture>
+  <img src="https://api.iconify.design/mdi/email-outline.svg?color=%23EA4335" width="27" height="27" alt="Email" />
 </a>&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/krysna-dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/github.svg?color=%23F0F6FC" />
-    <img src="https://api.iconify.design/mdi/github.svg?color=%2324262B" width="27" height="27" alt="GitHub" />
-  </picture>
+  <img src="https://api.iconify.design/mdi/github.svg?color=%236E7781#gh-light-mode-only" width="27" height="27" alt="GitHub" />
+  <img src="https://api.iconify.design/mdi/github.svg?color=%23F0F6FC#gh-dark-mode-only" width="27" height="27" alt="GitHub" />
 </a>
 
 </div>
@@ -38,42 +30,31 @@ About
 
 IT undergraduate at Lord Buddha Education Foundation, Kathmandu, interested in Artificial Intelligence, Machine Learning, and Data Analytics.
 
-Currently building my foundations in programming and data through hands-on projects, experimentation, and continuous learning.
+Currently strengthening my programming and analytical foundations through hands-on projects, experimentation, and continuous learning.
 
 Tech Stack & Tools
 
 <div align="center">
 
-PROGRAMMING LANGUAGES
+LANGUAGES
 
-<img src="https://skillicons.dev/icons?i=python,r,java,js&theme=light" />
 <img src="https://skillicons.dev/icons?i=python,r,java,js&theme=dark" />
 
-<br/><br/>
+<br/>
 
 WEB TECHNOLOGIES
 
-<img src="https://skillicons.dev/icons?i=html,css&theme=light" /> <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
+
+<br/>
+
+DATABASE & TOOLS
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,figma&theme=dark" />
 
 <br/><br/>
 
-DATABASES & DATA TOOLS
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=light" />
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-
-<br/><br/>
-
-DEVELOPMENT & DESIGN TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" />
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
-
-</div>
-
-<div align="center">
-
-<sub>Pandas · Microsoft Excel · Google Sheets · Exploratory Data Analysis</sub>
+<sub>Also working with Pandas · Excel · Google Sheets · Exploratory Data Analysis</sub>
 
 </div>
 
@@ -83,32 +64,40 @@ Selected Projects
 <tr>
 <td width="50%" valign="top">
 
-<h3>01. U-19 Basketball Analytics</h3>
+<sub>01 / ANALYTICS</sub>
 
-Social media performance, campaign engagement, and audience insights.
+U-19 Basketball Analytics
+
+Social media engagement and campaign performance insights.
 
 </td>
 <td width="50%" valign="top">
 
-<h3>02. NBA Player Efficiency</h3>
+<sub>02 / PYTHON</sub>
 
-Basketball performance metrics and player efficiency analysis.
+NBA Player Efficiency
+
+Exploring player performance through statistical analysis.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>03. Retail Sales EDA</h3>
+<sub>03 / DATA ANALYSIS</sub>
 
-Retail trends, purchasing patterns, and customer behavior exploration.
+Retail Sales EDA
+
+Uncovering retail trends and customer purchasing patterns.
 
 </td>
 <td width="50%" valign="top">
 
-<h3>04. ATITHI</h3>
+<sub>04 / UI & UX</sub>
 
-User-centered interface design and digital experience concept.
+ATITHI
+
+A user-centered interface and digital experience concept.
 
 </td>
 </tr>
@@ -116,11 +105,10 @@ User-centered interface design and digital experience concept.
 
 <div align="center">
 
-01 · U-19 Analytics  · 
-02 · NBA Efficiency
-
-03 · Retail Sales  · 
-04 · ATITHI
+↗ 01  · 
+↗ 02  · 
+↗ 03  · 
+↗ 04
 
 <br/>
 
@@ -132,8 +120,7 @@ GitHub Activity
 
 <div align="center">
 
-<img src="./profile/stats.svg" height="145" alt="GitHub Statistics" />
-<img src="./profile/top-langs.svg" height="145" alt="Most Used Languages" />
+<img src="./profile/stats.svg" height="145" alt="GitHub Statistics" /> <img src="./profile/top-langs.svg" height="145" alt="Most Used Languages" />
 
 <br/>
 
