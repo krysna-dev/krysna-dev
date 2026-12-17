@@ -1,104 +1,154 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="./assets/Brand%20Mark.png" width="340" alt="KRYSNA Brand Mark" />
+\<img src="./assets/Brand%20Mark.png" width="340" alt="KRYSNA Brand Mark" />
 
-Krishna Bala Shrestha
+### Krishna Bala Shrestha
 
-IT Undergraduate · Aspiring AI Engineer · Data Enthusiast
+**IT Undergraduate · Aspiring AI Engineer · Data Enthusiast**
 
-Exploring intelligence. Building with code. Making sense of data.
+*Exploring intelligence. Building with code. Making sense of data.*
 
-<br/>
+\<br/>
 
-<a href="https://krysna.is-a.dev"><img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/globe.svg" width="27" height="27" alt="Portfolio" /></a>   
-<a href="https://www.linkedin.com/in/krishna-bala-shrestha/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="27" height="27" alt="LinkedIn" /></a>   
-<a href="mailto:krishnashrestha2006@gmail.com"><img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/envelope.svg" width="27" height="27" alt="Email" /></a>   
-<a href="https://github.com/krysna-dev"><img src="https://cdn.simpleicons.org/github/C9D1D9" width="27" height="27" alt="GitHub" /></a>
+\<a href="[https://krysna.is-a.dev](https://krysna.is-a.dev)">
+&#x20; \<picture>
+&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="[https://api.iconify.design/mdi/web.svg?color=%23F0F6FC](https://api.iconify.design/mdi/web.svg?color=%23F0F6FC)" />
+&#x20;   \<img src="[https://api.iconify.design/mdi/web.svg?color=%2324262B](https://api.iconify.design/mdi/web.svg?color=%2324262B)" width="27" height="27" alt="Portfolio" />
+&#x20; \</picture>
+\</a>\&nbsp;\&nbsp;\&nbsp;
+\<a href="[https://www.linkedin.com/in/krishna-bala-shrestha/](https://www.linkedin.com/in/krishna-bala-shrestha/)">
+&#x20; \<img src="[https://cdn.simpleicons.org/linkedin/0A66C2](https://cdn.simpleicons.org/linkedin/0A66C2)" width="27" height="27" alt="LinkedIn" />
+\</a>\&nbsp;\&nbsp;\&nbsp;
+\<a href="mailto\:krishnashrestha2006\@gmail.com">
+&#x20; \<picture>
+&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="[https://api.iconify.design/mdi/email-outline.svg?color=%23F0F6FC](https://api.iconify.design/mdi/email-outline.svg?color=%23F0F6FC)" />
+&#x20;   \<img src="[https://api.iconify.design/mdi/email-outline.svg?color=%2324262B](https://api.iconify.design/mdi/email-outline.svg?color=%2324262B)" width="27" height="27" alt="Email" />
+&#x20; \</picture>
+\</a>\&nbsp;\&nbsp;\&nbsp;
+\<a href="[https://github.com/krysna-dev](https://github.com/krysna-dev)">
+&#x20; \<picture>
+&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="[https://api.iconify.design/mdi/github.svg?color=%23F0F6FC](https://api.iconify.design/mdi/github.svg?color=%23F0F6FC)" />
+&#x20;   \<img src="[https://api.iconify.design/mdi/github.svg?color=%2324262B](https://api.iconify.design/mdi/github.svg?color=%2324262B)" width="27" height="27" alt="GitHub" />
+&#x20; \</picture>
+\</a>
 
-</div>
+\</div>
 
-About
+---
 
-IT undergraduate at Lord Buddha Education Foundation, Kathmandu, interested in Artificial Intelligence, Machine Learning, and Data Analytics.
+### About
+
+IT undergraduate at **Lord Buddha Education Foundation, Kathmandu**, interested in Artificial Intelligence, Machine Learning, and Data Analytics.
 
 Currently building my foundations in programming and data through hands-on projects, experimentation, and continuous learning.
 
-Tech Stack & Tools
+### Tech Stack & Tools
 
-Languages
+\<div align="center">
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=python,r,java,js&theme=dark" />
-</div>
+**PROGRAMMING LANGUAGES**
 
-Web Development
+\<img src="[https://skillicons.dev/icons?i=python,r,java,js&theme=light](https://skillicons.dev/icons?i=python,r,java,js\&theme=light)" />
+\<img src="[https://skillicons.dev/icons?i=python,r,java,js&theme=dark](https://skillicons.dev/icons?i=python,r,java,js\&theme=dark)" />
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
-</div>
+\<br/>\<br/>
 
-Data & Databases
+**WEB TECHNOLOGIES**
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-</div>
+\<img src="[https://skillicons.dev/icons?i=html,css&theme=light](https://skillicons.dev/icons?i=html,css\&theme=light)" /> \<img src="[https://skillicons.dev/icons?i=html,css&theme=dark](https://skillicons.dev/icons?i=html,css\&theme=dark)" />
 
-Tools & Design
+\<br/>\<br/>
 
-<div align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
-</div>
+**DATABASES & DATA TOOLS**
 
-<sub>Also working with Pandas · Microsoft Excel · Google Sheets · Exploratory Data Analysis</sub>
+\<img src="[https://skillicons.dev/icons?i=mysql&theme=light](https://skillicons.dev/icons?i=mysql\&theme=light)" />
+\<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)" />
 
-Featured Projects
+\<br/>\<br/>
 
-01 — U-19 Basketball Analytics ↗
+**DEVELOPMENT & DESIGN TOOLS**
 
-Analyzing social media performance, campaign engagement, and audience insights through data.
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light](https://skillicons.dev/icons?i=git,github,vscode,figma\&theme=light)" />
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma\&theme=dark)" />
 
-EXCEL DATA ANALYTICS
+\</div>
 
-02 — NBA Player Efficiency ↗
+\<div align="center">
 
-Exploring basketball player performance through statistical analysis and efficiency metrics.
+\<sub>Pandas · Microsoft Excel · Google Sheets · Exploratory Data Analysis\</sub>
 
-PYTHON PANDAS EDA
+\</div>
 
-03 — Retail Sales EDA ↗
+### Selected Projects
 
-Investigating retail sales patterns, business trends, and customer purchasing behavior.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-R DATA ANALYSIS
+\<h3>01. U-19 Basketball Analytics\</h3>
 
-04 — ATITHI ↗
+Social media performance, campaign engagement, and audience insights.
 
-Exploring user-centered design through interface concepts and digital experiences.
+\</td>
+\<td width="50%" valign="top">
 
-FIGMA UI/UX
+\<h3>02. NBA Player Efficiency\</h3>
 
-<div align="center">
+Basketball performance metrics and player efficiency analysis.
 
-<a href="https://github.com/krysna-dev?tab=repositories">Explore All Repositories →</a>
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-</div>
+\<h3>03. Retail Sales EDA\</h3>
 
-GitHub Activity
+Retail trends, purchasing patterns, and customer behavior exploration.
 
-<div align="center">
+\</td>
+\<td width="50%" valign="top">
 
-<img src="./profile/stats.svg" height="145" alt="GitHub Statistics" /> <img src="./profile/top-langs.svg" height="145" alt="Most Used Languages" />
+\<h3>04. ATITHI\</h3>
 
-<br/>
+User-centered interface design and digital experience concept.
 
-<img src="https://streak-stats.demolab.com/?user=krysna-dev&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" width="75%" alt="GitHub Contribution Streak" />
+\</td>
+\</tr>
+\</table>
 
-<br/><br/>
+\<div align="center">
 
-<img src="./assets/logo.png" width="55" alt="KRYSNA Logo" />
+[01 · U-19 Analytics](https://github.com/krysna-dev/u19-basketball-social-media-analytics)  · 
+[02 · NBA Efficiency](https://github.com/krysna-dev/nba-player-efficiency-eda)
 
-<br/>
+[03 · Retail Sales](https://github.com/krysna-dev/retail-sales-eda-r)  · 
+[04 · ATITHI](https://github.com/Krrishnasht1802/ATITHI)
 
-BUILDING · LEARNING · EVOLVING
+\<br/>
 
-</div>
+[Explore All Repositories →](https://github.com/krysna-dev?tab=repositories)
+
+\</div>
+
+---
+
+### GitHub Activity
+
+\<div align="center">
+
+\<img src="./profile/stats.svg" height="145" alt="GitHub Statistics" />
+\<img src="./profile/top-langs.svg" height="145" alt="Most Used Languages" />
+
+\<br/>
+
+\<img src="[https://streak-stats.demolab.com/?user=krysna-dev&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E](https://streak-stats.demolab.com/?user=krysna-dev\&hide_border=true\&background=0D1117\&ring=58A6FF\&fire=58A6FF\&currStreakNum=C9D1D9\&sideNums=C9D1D9\&currStreakLabel=58A6FF\&sideLabels=8B949E\&dates=8B949E)" width="75%" alt="GitHub Contribution Streak" />
+
+\<br/>\<br/>
+
+\<img src="./assets/logo.png" width="55" alt="KRYSNA Logo" />
+
+\<br/>
+
+**BUILDING · LEARNING · EVOLVING**
+
+\</div>
