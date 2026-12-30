@@ -31,7 +31,7 @@
 
 ---
 
-### About
+## About
 
 IT undergraduate at **Lord Buddha Education Foundation, Kathmandu**, interested in Artificial Intelligence, Machine Learning, and Data Analytics.
 
