@@ -5,7 +5,7 @@
 
 # Krishna Bala Shrestha
 
-**IT Undergraduate · Aspiring AI Engineer · Data Enthusiast**
+*IT Undergraduate · Aspiring AI Engineer · Data Enthusiast**
 
 *Exploring intelligence. Building with code. Making sense of data.*
 
